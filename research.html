@@ -61,3 +61,45 @@ permalink: /research/
 <p style="font-size: 1.1em; color: #2c3e50; font-family: Georgia, serif; font-size: 0.85em;"><a href="https://arxiv.org/abs/2603.04658">Cathryn Murphy, Schuyler Nicholson, Nahuel Freitas, Emanuele Penocchio, Todd Gingrich.	arXiv:2603.04658 [cond-mat.stat-mech]</a></p>
 <p style="font-size: 1.1em; color: #2c3e50; font-family: Georgia, serif; font-size: 0.85em;"><a href="https://github.com/cathrynpmurphy/Code-for-Dissipation-Reliability-Tradeoff-for-Stochastic-CMOS-Bits-in-Series">Open Source Code.</a></p>
 
+<hr style="margin: 2em 0 1em 0;">
+
+<p style="font-family: Georgia, serif; font-size: 1.2em; margin-bottom: 0.1em;">
+  Computing in Stochastic Chemical Reaction Networks
+</p>
+
+<p style="font-family: Georgia, serif; font-size: 1.0em; font-style: italic; color: #2c3e50; margin-bottom: 0.3em;">
+  Braess's Paradox in a Stochastic Chemical Reaction Network
+</p>
+
+<figure>
+  <video src="/assets/images/BraessParadoxCRN.mp4" autoplay loop muted playsinline style="width: 100%;"></video>
+  <figcaption style="font-size: 0.75em; color: #666; line-height: 1.2; text-align: justify; margin-bottom: 0.1em;">
+      Gillespie simulation of the reaction network without (left) and with (right) the bridge reaction Z &#8652; Z&#8242;.
+      Each dot is a net reaction event, and the numbers beside each edge are running-average currents.
+      Bottom: the running-average output of B settles to a lower value once the bridge is added.
+  </figcaption>
+</figure>
+
+<p style="font-family: Georgia, serif; font-size: 0.85em; margin-bottom: 0.3em;">
+    In Braess's paradox, adding a road to a congested traffic network makes every driver's commute longer.
+  Each driver takes the route that is fastest for them, and the new shortcut draws everyone onto the
+  congested roads at once. We asked whether a chemical reaction network can behave the same way, with
+  molecular flux playing the role of traffic.
+</p>
+<p style="font-family: Georgia, serif; font-size: 0.85em; margin-bottom: 0.3em;">
+    Our network converts a chemostatted species A into B along two parallel routes, each combining a
+  "buffered" step and a "congested" step. In the buffered step, a byproduct builds up against a reservoir,
+  so the cost of pushing more flux grows only slowly, like a fixed-time highway. In the congested step, an
+  enzyme with a fixed total amount saturates, so the cost rises steeply near capacity, like a road that
+  jams. Every reaction is reversible and obeys local detailed balance, and the only driving force is the
+  chemical potential difference between A and B. Reversibility is what plays the role of driver choice:
+  back-pressure from downstream congestion redistributes flux until every route in use carries the same
+  total driving force.
+</p>
+<p style="font-family: Georgia, serif; font-size: 0.85em; margin-bottom: 0.1em;">
+    Adding a bridge between the two routes lowers the production of B by about 27% in the mass-action limit
+  and by about 30% in stochastic simulations with only a handful of enzymes. The paradox depends on enzyme
+  saturation: when the enzymes operate far from capacity, the same bridge increases the output instead.
+</p>
+
+<p style="font-size: 1.1em; color: #2c3e50; font-family: Georgia, serif; font-size: 0.85em;"><a href="https://github.com/cathrynpmurphy/Braess-s-Pardox-in-a-Chemical-Reaction-Network">Open Source Code.</a></p>
